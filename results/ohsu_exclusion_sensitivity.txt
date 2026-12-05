@@ -1,0 +1,132 @@
+
+=== Original sample ===
+N: 119
+Site counts:
+site
+OHSU    33
+SDSU    30
+KKI     27
+GU      15
+UCD     14
+Name: count, dtype: int64
+R-squared: 0.1666
+Adjusted R-squared: 0.0978
+Baseline R-squared: 0.1602
+
+FC_NAc_rACC
+b = 6.0589
+SE = 6.9016
+t = 0.8779
+p = 0.3819
+95% CI: [-7.6199, 19.7378]
+
+FC_AI_a24pr
+b = -1.0498
+SE = 6.1171
+t = -0.1716
+p = 0.8641
+95% CI: [-13.1736, 11.0741]
+
+Change in R-squared: 0.0065
+Joint FC F(2, 109) = 0.4237
+Joint FC p = 0.6557
+
+Full regression summary:
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       SRS_MOTIVATION_T   R-squared:                       0.167
+Model:                            OLS   Adj. R-squared:                  0.098
+Method:                 Least Squares   F-statistic:                     2.422
+Date:                Fri, 04 Dec 2026   Prob (F-statistic):             0.0151
+Time:                        20:21:53   Log-Likelihood:                -469.50
+No. Observations:                 119   AIC:                             959.0
+Df Residuals:                     109   BIC:                             986.8
+Df Model:                           9                                         
+Covariance Type:            nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                61.0067      9.662      6.314      0.000      41.857      80.157
+C(SEX)[T.2.0]             0.3812      3.097      0.123      0.902      -5.758       6.520
+C(site)[T.KKI]            6.1202      4.289      1.427      0.156      -2.380      14.620
+C(site)[T.OHSU]           5.3577      4.165      1.286      0.201      -2.897      13.612
+C(site)[T.SDSU]          15.0099      4.302      3.489      0.001       6.484      23.536
+C(site)[T.UCD]           -1.2523      5.500     -0.228      0.820     -12.152       9.648
+FC_NAc_rACC               6.0589      6.902      0.878      0.382      -7.620      19.738
+FC_AI_a24pr              -1.0498      6.117     -0.172      0.864     -13.174      11.074
+AGE_AT_SCAN              -0.0113      0.564     -0.020      0.984      -1.130       1.107
+DCAN_retained_mean_FD    22.2553     49.833      0.447      0.656     -76.513     121.023
+==============================================================================
+Omnibus:                        2.669   Durbin-Watson:                   2.286
+Prob(Omnibus):                  0.263   Jarque-Bera (JB):                2.672
+Skew:                           0.324   Prob(JB):                        0.263
+Kurtosis:                       2.655   Cond. No.                         530.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+=== OHSU excluded ===
+N: 86
+Site counts:
+site
+SDSU    30
+KKI     27
+GU      15
+UCD     14
+Name: count, dtype: int64
+R-squared: 0.2242
+Adjusted R-squared: 0.1436
+Baseline R-squared: 0.2196
+
+FC_NAc_rACC
+b = 2.4948
+SE = 7.8356
+t = 0.3184
+p = 0.7510
+95% CI: [-13.1078, 18.0974]
+
+FC_AI_a24pr
+b = -3.8071
+SE = 6.7821
+t = -0.5614
+p = 0.5762
+95% CI: [-17.3119, 9.6977]
+
+Change in R-squared: 0.0046
+Joint FC F(2, 77) = 0.2285
+Joint FC p = 0.7963
+
+Full regression summary:
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       SRS_MOTIVATION_T   R-squared:                       0.224
+Model:                            OLS   Adj. R-squared:                  0.144
+Method:                 Least Squares   F-statistic:                     2.782
+Date:                Fri, 04 Dec 2026   Prob (F-statistic):            0.00931
+Time:                        20:21:53   Log-Likelihood:                -337.54
+No. Observations:                  86   AIC:                             693.1
+Df Residuals:                      77   BIC:                             715.2
+Df Model:                           8                                         
+Covariance Type:            nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                71.8408     11.630      6.177      0.000      48.683      94.999
+C(SEX)[T.2.0]            -2.3403      3.556     -0.658      0.512      -9.421       4.741
+C(site)[T.KKI]            6.3526      4.280      1.484      0.142      -2.170      14.875
+C(site)[T.SDSU]          15.6969      4.328      3.627      0.001       7.079      24.314
+C(site)[T.UCD]            0.9663      5.655      0.171      0.865     -10.295      12.228
+FC_NAc_rACC               2.4948      7.836      0.318      0.751     -13.108      18.097
+FC_AI_a24pr              -3.8071      6.782     -0.561      0.576     -17.312       9.698
+AGE_AT_SCAN              -0.4030      0.648     -0.622      0.536      -1.694       0.888
+DCAN_retained_mean_FD   -19.0368     66.043     -0.288      0.774    -150.546     112.472
+==============================================================================
+Omnibus:                        1.354   Durbin-Watson:                   2.537
+Prob(Omnibus):                  0.508   Jarque-Bera (JB):                1.366
+Skew:                           0.218   Prob(JB):                        0.505
+Kurtosis:                       2.563   Cond. No.                         608.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
