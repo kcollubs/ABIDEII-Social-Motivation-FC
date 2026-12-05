@@ -1,0 +1,60 @@
+Included: 119
+Excluded: 52
+Missing values:
+ participant_id      0
+site                0
+AGE_AT_SCAN         0
+SEX                 0
+SRS_MOTIVATION_T    0
+included            0
+dtype: int64
+
+AGE_AT_SCAN
+Included: 12.33 (2.58)
+Excluded: 10.38 (1.77)
+t = 5.7168
+df = 138.22
+p = 0.000000
+Cohen's d = 0.8239
+
+SRS_MOTIVATION_T
+Included: 70.97 (13.76)
+Excluded: 68.75 (14.60)
+t = 0.9289
+df = 92.24
+p = 0.355350
+Cohen's d = 0.1581
+
+SEX
+included  False  True 
+SEX                   
+1.0          40     95
+2.0          12     24
+Column percentages:
+included  False  True 
+SEX                   
+1.0       76.92  79.83
+2.0       23.08  20.17
+Odds ratio = 0.8421
+Fisher's p = 0.686541
+
+SITE
+included  False  True 
+site                  
+GU           21     15
+KKI          25     27
+OHSU          0     33
+SDSU          2     30
+UCD           4     14
+Chi-square = 44.7511
+df = 4
+p = 0.00000000
+Cramer's V = 0.5116
+Expected cell counts:
+included  False  True 
+site                  
+GU        10.95  25.05
+KKI       15.81  36.19
+OHSU      10.04  22.96
+SDSU       9.73  22.27
+UCD        5.47  12.53
