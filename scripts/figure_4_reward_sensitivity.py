@@ -13,7 +13,7 @@ os.makedirs("results/figures", exist_ok=True)
 
 formula = (
     "SRS_MOTIVATION_T ~ FC_NAc_rACC + FC_AI_a24pr "
-    "+ AGE_AT_SCAN + SEX + DCAN_retained_mean_FD + C(site)"
+    "+ AGE_AT_SCAN + C(SEX) + DCAN_retained_mean_FD + C(site)"
 )
 
 results = []
@@ -67,11 +67,16 @@ low_motion = df[
 
 fit_model(low_motion, "Lower motion: FD ≤0.12")
 
+# 6. OHSU exclusion sensitivity
+no_ohsu = df[df["site"] != "OHSU"].copy()
+
+fit_model(no_ohsu, "OHSU excluded")
+
 # Convert results to dataframe
 res = pd.DataFrame(results)
 
 # Forest plot
-fig, ax = plt.subplots(figsize=(9, 5.2))
+fig, ax = plt.subplots(figsize=(9, 6.0))
 
 y = np.arange(len(res))[::-1]
 

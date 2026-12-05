@@ -9,7 +9,8 @@ tests = pd.DataFrame({
         "Three sites, >=5 minutes",
         "Lower-motion subset (FD <=0.12)",
         "Duration-group interaction",
-        "Duration interaction + site-specific slopes"
+        "Duration interaction + site-specific slopes",
+        "OHSU excluded"
     ],
     "p_uncorrected": [
         0.0831,
@@ -17,7 +18,8 @@ tests = pd.DataFrame({
         0.0316,
         0.5503,
         0.0413,
-        0.0753
+        0.0753,
+        0.7510
     ]
 })
 

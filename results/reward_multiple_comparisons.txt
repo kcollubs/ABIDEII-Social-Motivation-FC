@@ -1,0 +1,15 @@
+
+=== EXPLORATORY REWARD ANALYSES: BH-FDR ===
+
+                                   Analysis  p_uncorrected  p_FDR  Significant_FDR
+         Excluding influential observations         0.0831 0.1454            False
+                   Three sites, >=4 minutes         0.1314 0.1840            False
+                   Three sites, >=5 minutes         0.0316 0.1446            False
+            Lower-motion subset (FD <=0.12)         0.5503 0.6420            False
+                 Duration-group interaction         0.0413 0.1446            False
+Duration interaction + site-specific slopes         0.0753 0.1454            False
+                              OHSU excluded         0.7510 0.7510            False
+
+Number of tests: 7
+FDR threshold: 0.05
+Significant after FDR: 0
